@@ -1,0 +1,42 @@
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;  
+  gap: 10px;        
+}
+
+.cards-container .card {
+  flex: 0 0 calc(33.333% - 10px);
+  box-sizing: border-box;
+  margin-bottom: 10px;
+  border-bottom-right-radius: 20px;
+}
+
+textarea.form-control {
+  resize: none;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.section-0 .card-bg { background-color: #d4edda; }
+.section-1 .card-bg { background-color: #f8d7da; }
+.section-2 .card-bg { background-color: #fff3cd; }
+.section-3 .card-bg { background-color: #d1ecf1; }
+
+
+.section-0 .textarea-bg { background-color: #c3e6cb; }
+.section-1 .textarea-bg { background-color: #f5c6cb; }
+.section-2 .textarea-bg { background-color: #ffeeba; }
+.section-3 .textarea-bg { background-color: #bee5eb; }
+
+
+@media (max-width: 768px) {
+    .cards-container {
+        display: block;
+    }
+}
+
+.card-counter {
+  font-size: 12px;
+  font-weight: 600;
+  color: #555;
+}
